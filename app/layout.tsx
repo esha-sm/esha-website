@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { SidebarFoldProvider } from "./components/SectionLayout";
 import "./globals.css";
 
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
         <SidebarFoldProvider>{children}</SidebarFoldProvider>
+        <Analytics />
       </body>
     </html>
   );
