@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { SectionLayout } from "./components/SectionLayout";
 import { AboutIntro } from "./components/AboutIntro";
 import { AboutStickyNote } from "./components/AboutStickyNote";
@@ -543,14 +544,16 @@ export default function Home() {
             <div className="lab-landing-grid">
               <div className="lab-copy-stack">
                 <p className="lab-intro">
-                  Welcome to my lab! I put my messy notes here.
+                  Welcome to my lab! I put my creative experiments here.
                 </p>
 
                 <div className="lab-project-row">
-                  <span className="lab-project-title">
-                    The post shop
-                  </span>
-                  <span className="lab-project-status">(coming soon)</span>
+                  <Link
+                    href="/lab/vision-board-workshop"
+                    className="lab-project-title"
+                  >
+                    The vision board workshop
+                  </Link>
                 </div>
               </div>
             </div>
